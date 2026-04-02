@@ -1,31 +1,7 @@
-h2{
-        color:red;
-        background-color: aqua;
-    }
-h3{
-    color:blue;
-    background-color: yellow;
+#box{
+    background-color:blue;
 }
 
-p{
-    color:green;
-    background-color: pink;
-}
 button{
-    color: white;
-    background-color: black;
-}
-
-body{
-    background-color: lightgray;
-} 
-
-#CS1{  
-    color:black;
-    background-color:orange;
-}
-
-.CS2{   
-    color:pink;
-    background-color: lightblue;
+    background-color: green;
 }
